@@ -1,0 +1,25 @@
+{
+  "variant": "improved",
+  "seed": 42,
+  "episodes": 1000,
+  "training_steps": 41339,
+  "elapsed_seconds": 146.835,
+  "last_50_train_mean_score": 0.18,
+  "last_50_train_max_score": 2,
+  "evaluation": {
+    "mean_reward": 1.8933333333333333,
+    "mean_score": 0.8666666666666667,
+    "max_score": 3.0,
+    "mean_length": 76.6
+  },
+  "configuration": {
+    "learning_rate": 0.001,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "target_update": 500,
+    "epsilon_decay_steps": 10000,
+    "gap_size": 0.3,
+    "pipe_speed": 0.012,
+    "max_steps": 1000
+  }
+}

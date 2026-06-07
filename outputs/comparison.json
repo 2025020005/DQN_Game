@@ -1,0 +1,10 @@
+{
+  "experiment": "DQN Flappy Bird, seed 42, 1000 training episodes",
+  "baseline_evaluation_mean_score": 0.7333333333333333,
+  "improved_evaluation_mean_score": 0.8666666666666667,
+  "mean_score_absolute_change": 0.1333333333333334,
+  "mean_score_relative_change_percent": 18.181818181818194,
+  "baseline_evaluation_mean_length": 69.0,
+  "improved_evaluation_mean_length": 76.6,
+  "notes": "Single training seed; evaluation uses 30 held-out environment seeds."
+}
